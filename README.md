@@ -1,0 +1,27 @@
+# Theo dõi đầu việc TPCN
+
+Trang theo dõi đầu việc theo hạn và theo mục tiêu BSC, có giao diện sáng và tối. Một file HTML, không cần cài đặt.
+
+## Bật trang web (làm một lần)
+1. Vào **Settings → General**, kéo xuống **Danger Zone → Change repository visibility**, chọn **Public**. Gói GitHub miễn phí chỉ mở được trang web từ repository công khai.
+2. Vào **Settings → Pages**. Ở **Source** chọn **Deploy from a branch**, chọn nhánh **main**, thư mục **/ (root)**, bấm **Save**.
+3. Chờ 1–2 phút rồi mở https://mxnn11761.github.io/theo-doi-dau-viec-tpcn/
+4. Trên điện thoại Android, mở bằng Chrome, bấm menu ⋮ rồi chọn **Thêm vào màn hình chính**.
+
+## Dùng chung điện thoại và máy tính
+1. Bấm nút **Đồng bộ** ở đầu trang.
+2. Nếu trình duyệt đã kết nối Nitro Lãi Kép, bấm **Dùng token đã lưu ở Nitro Lãi Kép**. Nếu chưa, tạo token GitHub chỉ có quyền `gist` rồi dán vào.
+3. Làm lại trên máy kia. Trang tự tìm đúng dữ liệu và tự đồng bộ mỗi khi có thay đổi.
+
+Khi kết nối, các đầu việc ví dụ sẽ tự được bỏ đi.
+
+## Dữ liệu nằm ở đâu
+- Đầu việc bạn nhập nằm trong trình duyệt và trong một Gist bí mật (`dau-viec-tpcn.json`), không nằm trong repository này.
+- Gist bí mật không hiện công khai, nhưng ai có đường link đều xem được. Không chia sẻ link đó.
+- Token chỉ lưu trên từng trình duyệt. **Không đưa token hay tệp sao lưu lên repository.**
+
+## Cập nhật phiên bản
+1. Sửa `index.html`, đổi `VER`.
+2. Đổi `version` trong `version.json` cho khớp.
+3. Đổi `CACHE` trong `sw.js`.
+4. Đẩy lên nhánh `main`. Sau 1–2 phút trang tự cập nhật, các máy đang mở sẽ hiện "Có phiên bản mới". Dữ liệu đã nhập được giữ nguyên.
