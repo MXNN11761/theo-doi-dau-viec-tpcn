@@ -6,7 +6,7 @@ Trang theo dõi đầu việc theo hạn và theo mục tiêu BSC, có giao di�
 1. Vào **Settings → General**, kéo xuống **Danger Zone → Change repository visibility**, chọn **Public**. Gói GitHub miễn phí chỉ mở được trang web từ repository công khai.
 2. Vào **Settings → Pages**. Ở **Source** chọn **Deploy from a branch**, chọn nhánh **main**, thư mục **/ (root)**, bấm **Save**.
 3. Chờ 1–2 phút rồi mở https://mxnn11761.github.io/theo-doi-dau-viec-tpcn/
-4. Trên điện thoại Android, mở bằng Chrome, bấm menu ⋮ rồi chọn **Thêm vào màn hình chính**.
+4. Trên điện thoại Android, mở bằng Chrome rồi bấm nút **Cài app** ở đầu trang. Nếu không hiện hộp cài đặt, bấm menu ⋮ và chọn **Thêm vào màn hình chính**.
 
 ## Dùng chung điện thoại và máy tính
 1. Bấm nút **Đồng bộ** ở đầu trang.

@@ -1,14 +1,22 @@
 {
+  "id": "/theo-doi-dau-viec-tpcn/index.html",
   "name": "Theo dõi đầu việc TPCN",
   "short_name": "Đầu việc",
+  "description": "Theo dõi đầu việc theo hạn và theo mục tiêu BSC",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#000000",
   "theme_color": "#000000",
   "lang": "vi",
+  "categories": ["business", "productivity"],
   "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+    { "src": "app-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "app-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "app-mask-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "screenshots": [
+    { "src": "anh-dien-thoai.jpg", "sizes": "780x1600", "type": "image/jpeg", "form_factor": "narrow", "label": "Danh sách đầu việc trên điện thoại" },
+    { "src": "anh-may-tinh.jpg", "sizes": "1366x800", "type": "image/jpeg", "form_factor": "wide", "label": "Danh sách đầu việc trên máy tính" }
   ]
 }
