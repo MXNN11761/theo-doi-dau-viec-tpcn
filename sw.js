@@ -1,6 +1,6 @@
 /* Có mạng thì lấy bản mới, mất mạng thì dùng bản đã lưu. Không lưu version.json và dữ liệu GitHub. */
-const CACHE='dauviec-1.5';
-const CORE=['./','./index.html','./manifest.webmanifest','./mat-na.webp','./khoi.jpg','./icon-192.png','./icon-512.png','./apple-touch-icon.png'];
+const CACHE='dauviec-2.0';
+const CORE=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./apple-touch-icon.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('dauviec-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{
