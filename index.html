@@ -30,7 +30,7 @@ button:hover{border-color:var(--ink)}
 [hidden]{display:none!important}
 .go{background:linear-gradient(#0f7a47,#053a20);border-color:#2bff88;color:#fff;box-shadow:0 0 18px #2bff8840,inset 0 1px 0 #ffffff40}
 .go:hover{border-color:#fff;box-shadow:0 0 28px #2bff8880}
-#hero{position:relative;overflow:hidden;background:#010302;height:clamp(590px,56vw,760px);isolation:isolate}
+#hero{position:relative;overflow:hidden;background:#010302;height:min(clamp(530px,50.4vw,684px),max(440px,calc(100svh - 128px)));isolation:isolate}
 #hero>*{position:absolute}
 .fog{inset:-6%;background:url(khoi.jpg) center/cover}
 .fog.f{inset:auto -10% -4%;height:52%;mix-blend-mode:screen;opacity:.42;-webkit-mask:linear-gradient(#0000,#000 55%);mask:linear-gradient(#0000,#000 55%)}
@@ -54,7 +54,7 @@ button:hover{border-color:var(--ink)}
 .top button:hover{border-color:#2bff88}
 #gh::before{content:'';display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:8px;background:#8b93a1}
 #gh[data-s=ok]::before{background:#3ee08f}#gh[data-s=run]::before{background:#ffb627}#gh[data-s=err]::before{background:#ff3d55}
-h1{font:italic 900 clamp(35px,9.800vw,84px)/1.02 var(--disp);text-transform:uppercase;letter-spacing:-.02em;margin:0;color:#dfeee6}
+h1{font:italic 900 clamp(35px,min(9.800vw,10svh),80px)/1.02 var(--disp);text-transform:uppercase;letter-spacing:-.02em;margin:0;color:#dfeee6}
 h1 span{display:block;padding:.12em .1em 0;background:linear-gradient(#f4faf7 12%,#93a8a0 44%,#2e6b57 58%,#1fae78 92%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 2px 0 #000) drop-shadow(0 0 16px #12c56b73)}
 h1 span+span{font-size:.62em;letter-spacing:.42em;padding:.02em 0 0 .42em;line-height:1.15}
 #hud{background:linear-gradient(#030605,#06110b);border-bottom:1px solid #1c6b42}
@@ -151,7 +151,7 @@ input[type=range]{padding:0;border:0;accent-color:#0f9a58}
 <div class="acts w"><button class="go">Kết nối và đồng bộ</button><button type="button" id="gx">Đóng</button><button type="button" id="gq" class="late">Ngắt kết nối</button></div></form></dialog>
 <div id="toast" role="status" hidden><span></span><button>Hoàn tác</button></div>
 <script>{
-const VER='1.4';
+const VER='1.5';
 const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const get=k=>{try{return localStorage.getItem(k)}catch{return null}},put=(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v);return true}catch{return false}};
 const json=s=>{try{return JSON.parse(s)}catch{return null}};
