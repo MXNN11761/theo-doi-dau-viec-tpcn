@@ -15,8 +15,11 @@ Trang theo dõi đầu việc theo hạn và theo mục tiêu BSC, có giao di�
 
 Khi kết nối, các đầu việc ví dụ sẽ tự được bỏ đi.
 
+## Theo dõi khai trương
+Bấm tab **Khai trương**, rồi **Thêm cửa hàng**. Mỗi cửa hàng có tên, mã store (cập nhật khi có), mail, ngày khai trương và bốn bước sẵn: DMHH, CTKM khai trương, Đặt hàng, Tủ đông, tủ mát về. Có thể thêm, đổi tên hoặc bỏ bước, và thêm thông tin tùy ý.
+
 ## Dữ liệu nằm ở đâu
-- Đầu việc bạn nhập nằm trong trình duyệt và trong một Gist bí mật (`dau-viec-tpcn.json`), không nằm trong repository này.
+- Đầu việc và cửa hàng bạn nhập nằm trong trình duyệt và trong một Gist bí mật (`dau-viec-tpcn.json` và `khai-truong-tpcn.json`), không nằm trong repository này.
 - Gist bí mật không hiện công khai, nhưng ai có đường link đều xem được. Không chia sẻ link đó.
 - Token chỉ lưu trên từng trình duyệt. **Không đưa token hay tệp sao lưu lên repository.**
 
