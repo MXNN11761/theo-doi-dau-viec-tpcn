@@ -1,5 +1,5 @@
 {
-  "version": "2.5",
+  "version": "2.6",
   "date": "2027-01-01",
-  "notes": "Khai trương: nạp từ file lịch, hỏi khi trùng cửa hàng"
+  "notes": "Khai trương: thêm mã store ngay trên thẻ, làm nổi ngày và tiến độ. Danh bạ: tự sửa số thiếu số 0, số cách bằng dấu cách hoặc dấu chấm"
 }

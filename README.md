@@ -21,7 +21,7 @@ Bấm tab **Khai trương**, rồi **Thêm cửa hàng**. Mỗi cửa hàng có 
 Nút **Nạp từ file lịch khai trương** đọc file Excel có cột tên cửa hàng, ngày khai trương, địa chỉ, khu vực, ghi chú (và mã store, mail nếu có) rồi tự điền. Cửa hàng trùng mã, tên hoặc địa chỉ sẽ được hỏi trước khi ghi.
 
 ## Danh bạ
-Bấm tab **Danh bạ**, rồi **Nạp từ file Excel** để đưa file danh bạ vào máy đang dùng. Tìm theo tên, số, nhà cung cấp; bấm số để gọi; bấm **Sửa** để cập nhật. Nút **Tải file cho điện thoại** tạo file `.vcf` để nhập vào ứng dụng Danh bạ.
+Bấm tab **Danh bạ**, rồi **Nạp từ file Excel** để đưa file danh bạ vào máy đang dùng. Tìm theo tên, số, nhà cung cấp; bấm số để gọi; bấm **Sửa** để cập nhật. Số thiếu số 0 ở đầu, cách nhau bằng dấu cách hoặc dấu chấm được tự sửa; số không đủ chữ số giữ nguyên như đã ghi. Nút **Tải file cho điện thoại** tạo file `.vcf` để nhập vào ứng dụng Danh bạ.
 
 Danh bạ chỉ nằm trên máy đã nạp. Muốn dùng chung nhiều máy, mở **Đồng bộ** và tích **Đồng bộ cả danh bạ** trên từng máy. **Không đưa file danh bạ lên repository này.**
 
