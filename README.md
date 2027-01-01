@@ -16,7 +16,7 @@ Trang theo dõi đầu việc theo hạn và theo mục tiêu BSC, có giao di�
 Khi kết nối, các đầu việc ví dụ sẽ tự được bỏ đi.
 
 ## Theo dõi khai trương
-Bấm tab **Khai trương**, rồi **Thêm cửa hàng**. Mỗi cửa hàng có tên, mã store (cập nhật khi có), mail, ngày khai trương và bốn bước sẵn: DMHH, CTKM khai trương, Đặt hàng, Tủ đông, tủ mát về. Có thể thêm, đổi tên hoặc bỏ bước, và thêm thông tin tùy ý. Mỗi bước chứa được các việc nhỏ có ô tick riêng (**+ Việc nhỏ**); bước CTKM có sẵn: duyệt CTKM, đặt hàng CTKM, gửi Marketing, cài giá, kiểm tra giá. Tiến độ của bước tự tính theo việc nhỏ.
+Bấm tab **Khai trương**, rồi **Thêm cửa hàng**. Mỗi cửa hàng có tên, mã store (cập nhật khi có), mail, ngày khai trương và bốn bước sẵn: DMHH, CTKM khai trương, Đặt hàng, Tủ đông, tủ mát về. Có thể thêm, đổi tên hoặc bỏ bước, và thêm thông tin tùy ý. Mỗi bước chứa được các việc nhỏ có ô tick riêng (**+ Việc nhỏ**); bước CTKM có sẵn: duyệt CTKM, đặt hàng CTKM, gửi Marketing, cài giá, kiểm tra giá. Tiến độ của bước tự tính theo việc nhỏ. Bấm **+ Hạn** ở bước hoặc việc nhỏ để chọn ngày trên lịch.
 
 Nút **Nạp từ file lịch khai trương** đọc file Excel có cột tên cửa hàng, ngày khai trương, địa chỉ, khu vực, ghi chú (và mã store, mail nếu có) rồi tự điền. Cửa hàng trùng mã, tên hoặc địa chỉ sẽ được hỏi trước khi ghi.
 
