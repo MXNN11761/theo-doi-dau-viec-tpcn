@@ -1,5 +1,5 @@
 {
-  "version": "2.13",
+  "version": "2.14",
   "date": "2027-01-01",
-  "notes": "Hợp đồng thuê: 6 việc nhỏ, thông tin hợp đồng, xuất báo cáo Excel"
+  "notes": "Nút ẩn hiện việc nhỏ trên từng thẻ và cho cả danh sách"
 }
