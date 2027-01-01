@@ -1,5 +1,5 @@
 {
-  "version": "2.4",
+  "version": "2.5",
   "date": "2027-01-01",
-  "notes": "Thêm tab Danh bạ: tìm, gọi, sửa, nạp từ Excel, tải file cho điện thoại"
+  "notes": "Khai trương: nạp từ file lịch, hỏi khi trùng cửa hàng"
 }

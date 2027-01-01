@@ -18,6 +18,8 @@ Khi kết nối, các đầu việc ví dụ sẽ tự được bỏ đi.
 ## Theo dõi khai trương
 Bấm tab **Khai trương**, rồi **Thêm cửa hàng**. Mỗi cửa hàng có tên, mã store (cập nhật khi có), mail, ngày khai trương và bốn bước sẵn: DMHH, CTKM khai trương, Đặt hàng, Tủ đông, tủ mát về. Có thể thêm, đổi tên hoặc bỏ bước, và thêm thông tin tùy ý.
 
+Nút **Nạp từ file lịch khai trương** đọc file Excel có cột tên cửa hàng, ngày khai trương, địa chỉ, khu vực, ghi chú (và mã store, mail nếu có) rồi tự điền. Cửa hàng trùng mã, tên hoặc địa chỉ sẽ được hỏi trước khi ghi.
+
 ## Danh bạ
 Bấm tab **Danh bạ**, rồi **Nạp từ file Excel** để đưa file danh bạ vào máy đang dùng. Tìm theo tên, số, nhà cung cấp; bấm số để gọi; bấm **Sửa** để cập nhật. Nút **Tải file cho điện thoại** tạo file `.vcf` để nhập vào ứng dụng Danh bạ.
 
