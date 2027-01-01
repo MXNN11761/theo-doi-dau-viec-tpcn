@@ -4,6 +4,8 @@ Trang theo dõi đầu việc theo hạn và theo mục tiêu BSC, có giao di�
 
 Danh sách xếp theo nhóm mục tiêu, trong nhóm việc gần hạn nhất đứng trước. **+ Ghi ý tưởng mới** ở Kho ý tưởng tạo mục có tag đỏ, không bắt buộc có hạn và không tính vào phần trăm tiến độ; **Bắt tay làm** biến ý tưởng thành đầu việc. **Mục tiêu và màu tag** dùng để thêm mục tiêu riêng.
 
+**+ Hợp đồng thuê** theo dõi NCC, hạng mục, số store, thời gian thuê, trị giá chưa VAT, thanh toán và 6 việc nhỏ có thể thêm bớt. **Xuất Excel HĐ thuê** tạo file báo cáo.
+
 ## Bật trang web (làm một lần)
 1. Vào **Settings → General**, kéo xuống **Danger Zone → Change repository visibility**, chọn **Public**. Gói GitHub miễn phí chỉ mở được trang web từ repository công khai.
 2. Vào **Settings → Pages**. Ở **Source** chọn **Deploy from a branch**, chọn nhánh **main**, thư mục **/ (root)**, bấm **Save**.
