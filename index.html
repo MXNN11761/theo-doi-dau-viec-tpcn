@@ -133,7 +133,7 @@ h3{font:italic 800 18px/1.2 var(--disp);text-transform:uppercase;margin:6px 0 8p
 .km{font-size:15px}.km.add{border:1px dashed var(--nos);color:var(--nos)}
 .kv .dim,.kv .dim span{font-size:13px;color:light-dark(#686265,#837d80)}
 .kt .due{font-weight:700}.pc{color:var(--nos)}
-.ri{display:flex;align-items:center;justify-content:flex-end}.vi{display:flex;justify-content:space-between;align-items:center}.vi .ck{flex:1}.dl .due{font-size:13px;line-height:1.3;display:block;padding:0}.sb{border:0;background:none;color:var(--nos);font-size:13px;padding:0 0 0 8px;text-align:left;white-space:nowrap}
+.ri{display:flex;align-items:center;justify-content:flex-end}.vi{display:flex;justify-content:space-between;align-items:center}.vi .ck{flex:1}.dl .due{font-size:13px;line-height:1.3;display:block;padding:0}.sb{border:0;background:none;color:light-dark(#686265,#837d80);font-weight:400;font-size:13px;padding:0 0 0 8px;text-align:left;white-space:nowrap}
 .vn{grid-column:2/-1;display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:0 32px;padding-bottom:8px}
 .vn .ck{display:flex;align-items:center;gap:8px;border:0;background:none;padding:4px 0;font-weight:400;font-size:14px;line-height:1.3;text-align:left}.vn .ck i{flex:none;width:20px;height:20px;font-size:13px;border-width:1px}.vn .sb{padding:0}
 .on .vn .ck:not(.dn) i{background:none}.vn .dn i{background:var(--d1);border-color:var(--neo);color:#fff}.vn .dn span{text-decoration:line-through;color:var(--mut)}
@@ -142,6 +142,9 @@ h3{font:italic 800 18px/1.2 var(--disp);text-transform:uppercase;margin:6px 0 8p
 #lg7{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;text-align:center}#lg7 span{font-size:13px;color:var(--mut);padding:4px 0}#lg7 button{padding:0;font-weight:500;border-color:transparent}#lg7 button:hover{border-color:var(--ink)}
 #lg7 .td,.lc .td{border-color:var(--nos)}#lg7 .kt1{color:var(--hot);font-weight:800;border-bottom:3px solid var(--hot)}#lg7 .ch{background:var(--d1);color:#fff}
 .lc{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--mut);margin:10px 0}.lc i{display:inline-block;width:14px;height:14px;margin-right:6px;vertical-align:-2px;border:1px solid}.lc .kt1{border:0;border-bottom:3px solid var(--hot)}
+.sb:hover{color:var(--ink)}
+.dl.co{--c:var(--nos);border:1px solid var(--c);background:color-mix(in srgb,var(--c) 13%,transparent);padding:4px 9px;margin:4px 0 4px 8px}.dl.ht{--c:var(--hot)}.dl.lt{--c:var(--late)}
+.dl.co .due{color:var(--c);font-weight:700;text-align:center}.dl.xg{border-color:transparent;background:none}.dl.xg .due{color:var(--mut);font-weight:400}
 </style>
 </head>
 <body>
@@ -231,7 +234,7 @@ h3{font:italic 800 18px/1.2 var(--disp);text-transform:uppercase;margin:6px 0 8p
 <div class="acts"><button type="button" class="go" id="ix">Đã hiểu</button></div></dialog>
 <div id="toast" role="status" hidden><span></span><button>Hoàn tác</button></div>
 <script>{
-const VER='2.9';
+const VER='2.10';
 const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const get=k=>{try{return localStorage.getItem(k)}catch{return null}},put=(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v);return true}catch{return false}};
 const json=s=>{try{return JSON.parse(s)}catch{return null}};
@@ -320,7 +323,7 @@ return z+`<details data-g="${i}"${shut.has(i)?'':' open'}><summary><div class="h
 /* ---------- Khai trương ---------- */
 const kp=r=>avg(r.b),kdone=r=>r.b.length>0&&r.b.every(b=>b.s==3);
 const ylate=y=>!y.s&&!!y.d&&left(y.d)<0,blate=(r,b)=>b.s<3&&(!!(b.d||r.d)&&left(b.d||r.d)<0||b.c.some(ylate));
-const han=(r,b,y)=>{const o=y?{s:y.s?3:0,d:y.d}:b;return o.s==3&&!o.d?'':`<button class="sb dl" data-kd="${r.id}" data-b="${b.id}"${y?` data-y="${y.id}"`:''} aria-label="${o.d?'Hạn '+dmy(o.d)+', bấm để đổi':'Chọn hạn'}: ${E((y||b).t)}">${o.d?due(o):!y&&r.d&&left(r.d)<0?'<span class="due late">Quá ngày<br>khai trương</span>':'+ Hạn'}</button>`};
+const han=(r,b,y)=>{const o=y?{s:y.s?3:0,d:y.d}:b;return o.s==3&&!o.d?'':`<button class="sb dl${o.d?' co'+(o.s==3?' xg':left(o.d)<0?' lt':left(o.d)<4?' ht':''):''}" data-kd="${r.id}" data-b="${b.id}"${y?` data-y="${y.id}"`:''} aria-label="${o.d?'Hạn '+dmy(o.d)+', bấm để đổi':'Chọn hạn'}: ${E((y||b).t)}">${o.d?due(o):!y&&r.d&&left(r.d)<0?'<span class="due late">Quá ngày<br>khai trương</span>':'+ Hạn'}</button>`};
 const flip=new Map();
 const dmy=d=>d.split('-').reverse().join('/');
 const store=r=>{const p=kp(r),z=kdone(r),n=r.d?left(r.d):null,l=r.b.filter(b=>blate(r,b)).length,v=r.b.filter(b=>b.s==2).length;
