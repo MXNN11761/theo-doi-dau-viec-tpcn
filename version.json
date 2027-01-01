@@ -1,5 +1,5 @@
 {
-  "version": "2.15",
+  "version": "2.16",
   "date": "2027-01-01",
-  "notes": "Hợp đồng thuê: nhiều hạng mục, tự tính số tháng và trị giá, lưu hình ghi chú"
+  "notes": "Hợp đồng thuê: thêm việc nhỏ Triển khai CH"
 }
