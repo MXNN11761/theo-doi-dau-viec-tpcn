@@ -92,7 +92,7 @@ summary{cursor:pointer;padding:12px 0;list-style:none;display:grid;gap:6px}
 summary::-webkit-details-marker{display:none}
 .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font:italic 900 21px/1.15 var(--disp);text-transform:uppercase}
 .pr{height:10px;background:var(--line);overflow:hidden}.pr i{display:block;height:100%;background:linear-gradient(90deg,var(--d1),var(--neo))}
-.sub{padding-left:14px}.sub .row{grid-template-columns:minmax(0,1fr) auto}
+.sub{padding-left:14px}.sub .row:not(.idn){grid-template-columns:minmax(0,1fr) auto}
 .none{color:var(--mut);padding:20px 0;margin:0}
 footer{color:var(--mut);font-size:14px;margin:32px 0 100px;border-top:1px solid var(--line);padding-top:14px}
 footer p{max-width:70ch;margin:0 0 10px}
@@ -152,6 +152,17 @@ h3{font:italic 800 18px/1.2 var(--disp);text-transform:uppercase;margin:6px 0 8p
 .gh{border-left:5px solid var(--h);padding-left:10px;color:var(--h)}.gx{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:end}.gn2 .tv{display:none}
 .gr{display:grid;grid-template-columns:minmax(0,1fr) 52px 44px;gap:6px;margin-bottom:8px}.gr button{padding:0;font-size:20px}.gr .cl{background:var(--h);border-color:var(--ink)}.gr button:disabled{opacity:.35;cursor:not-allowed}#gb{display:inline-flex;flex-wrap:wrap;gap:6px}
 .gh span{white-space:nowrap}@media(max-width:480px){.gx{grid-template-columns:1fr}}.on .tg{opacity:.65}.ng{white-space:pre-line;overflow-wrap:anywhere;margin-top:3px}
+.kho{position:relative;overflow:hidden;margin:14px 0 12px;padding:16px;color:#f6eeee;background:radial-gradient(120% 140% at 88% 120%,#a5141c 0,#4a070c 38%,#120204 72%);border:1px solid #d3222c;clip-path:var(--cut)}
+.kho h3{margin:0;font:italic 900 24px/1.1 var(--disp);color:#fff;text-shadow:0 0 18px #ff2a1f}.kho p{margin:6px 0 12px;max-width:52ch;font-size:15px;color:#ffd9d4}.kho .so{display:flex;flex-wrap:wrap;gap:4px 18px;margin:0 0 12px;font-size:13px;color:#f0b9b3}.kho .so b{font:italic 900 22px/1 var(--disp);color:#fff;margin-right:5px;font-variant-numeric:lining-nums}
+.kho .acts{position:relative;z-index:1}.kho button{background:#0006;color:#fff;border-color:#ff6a60}.kho button:first-child{background:linear-gradient(#d3222c,#7c0d14);box-shadow:0 0 18px #ff2a1f66}.kho button:hover{border-color:#fff}
+.kho i{position:absolute;bottom:-8px;width:4px;height:4px;border-radius:50%;background:#ffb27a;box-shadow:0 0 8px 2px #ff5a2a;opacity:0}
+.idn{position:relative;grid-template-columns:44px minmax(0,1fr) auto;margin:10px 0;border:1px solid #c11f29;border-left-width:4px;background:linear-gradient(100deg,color-mix(in srgb,#d3222c calc(var(--n)*9%),var(--bg)),var(--bg) 85%);box-shadow:0 0 calc(var(--n)*7px) color-mix(in srgb,#ff2a1f 30%,transparent)}
+.idn:hover{background:linear-gradient(100deg,color-mix(in srgb,#d3222c 32%,var(--bg)),var(--bg) 92%)}.idn strong{font-size:17px}.idn .due{padding-right:12px}
+.idf{grid-column:2/-1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px;padding:0 12px 10px 0;font-size:13px;color:var(--mut)}.nong{display:flex;align-items:center;gap:2px}.nong svg{width:16px;height:16px;fill:var(--line)}.nong .lua{fill:light-dark(#d3222c,#ff5a3c)}.nong span{margin-left:6px}
+.idf button{background:linear-gradient(#c11f29,#7c0d14);color:#fff;border-color:#ff6a60;font-size:14px;padding-inline:14px}
+.idn.on{box-shadow:none;border-color:var(--line);background:none}
+@keyframes lua{0%{opacity:0;transform:translate(0,0)}15%{opacity:1}100%{opacity:0;transform:translate(var(--x),-150px)}}@keyframes nhip{50%{opacity:.55}}@keyframes boc{0%,100%{transform:none}20%{transform:scale(1.03)}35%{transform:translateX(-5px)}50%{transform:translateX(5px)}65%{transform:scale(1.02)}}
+@media(prefers-reduced-motion:no-preference){.kho i{animation:lua var(--t) linear infinite var(--w)}.idn:not(.on) .lua{animation:nhip 1.8s ease-in-out infinite}.boc{animation:boc .7s ease-out}}.boc{outline:3px solid #ff6a60;outline-offset:2px}
 </style>
 </head>
 <body>
@@ -243,7 +254,7 @@ h3{font:italic 800 18px/1.2 var(--disp);text-transform:uppercase;margin:6px 0 8p
 <div class="acts"><button type="button" class="go" id="ix">Đã hiểu</button></div></dialog>
 <div id="toast" role="status" hidden><span></span><button>Hoàn tác</button></div>
 <script>{
-const VER='2.11';
+const VER='2.12';
 const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const get=k=>{try{return localStorage.getItem(k)}catch{return null}},put=(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v);return true}catch{return false}};
 const json=s=>{try{return JSON.parse(s)}catch{return null}};
@@ -272,8 +283,8 @@ const okG=v=>v=='-'||okI(v);
 const clean=t=>{
 if(!t||typeof t.t!='string'||!t.t.trim()||!/^\d{4}-\d\d-\d\d$/.test(t.d)||isNaN(new Date(t.d))||!G[t.g]||!S[t.s]||!U.includes(t.u)||!(t.p>=0&&t.p<=100))return null;
 const x={id:typeof t.id=='string'&&/^[a-z0-9]{3,30}$/.test(t.id)?t.id:nid(),t:t.t.slice(0,160),g:+t.g,o:String(t.o??'').slice(0,60),d:t.d,u:t.u,s:+t.s,p:+t.p,k:String(t.k??'').slice(0,200),n:String(t.n??'').slice(0,500),m:+t.m||1};
-if(okG(t.v))x.v=t.v;if(t.l)x.l=1;if(t.l&&t.nd)x.nd=1;if(t.b>=0&&t.b<=100)x.b=+t.b;if(t.eg){x.eg=1;x.m=0}return x};
-/* Đầu việc: v mục tiêu tự thêm ('-' là chưa gắn), l=1 là ghi chú, nd=1 là không đặt hạn. Mục tiêu tự thêm: t tên, h số màu. */
+if(okG(t.v))x.v=t.v;if(t.l)x.l=1;if(t.l&&t.nd)x.nd=1;if(!t.l&&t.y)x.y=1;if(t.b>=0&&t.b<=100)x.b=+t.b;if(t.eg){x.eg=1;x.m=0}return x};
+/* Đầu việc: v mục tiêu tự thêm ('-' là chưa gắn), l=1 là ghi chú, nd=1 là không đặt hạn, y=1 là đầu việc sinh ra từ ý tưởng. Mục tiêu tự thêm: t tên, h số màu. */
 const cleanZ=t=>t&&typeof t.t=='string'&&t.t.trim()&&okI(t.id)?{id:t.id,t:t.t.trim().slice(0,40),h:t.h>=0&&t.h<12?Math.floor(t.h):6,m:+t.m||1}:null;
 /* Cửa hàng khai trương: t tên, c mã, e mail, d ngày khai trương, x thông tin thêm, b các bước. */
 const B0=['DMHH','CTKM khai trương','Đặt hàng','Tủ đông, tủ mát về'];
@@ -334,13 +345,21 @@ const optG=()=>{const v=$('fg').value,h='<option value="">Mọi mục tiêu</opt
 const optF=v=>{$('g').innerHTML=goalsL().map(g=>`<option value="${g.k}">${E(g.t)}</option>`).join('');$('g').value=v};
 const due=t=>{if(t.nd)return'<span class="due"></span>';const n=left(t.d),[,m,d]=t.d.split('-'),x=d+'/'+m;return t.s==3?`<span class="due">${x}</span>`:`<span class="due${n<0?' late':''}">${x}<br>${n<0?'Trễ '+-n+' ngày':n?'Còn '+n+' ngày':'Hôm nay'}</span>`};
 const info=(t,g=1)=>{const z=goalOf(t),a=[E(t.o),t.u=='Cao'&&t.s<3&&!t.l&&'<span class="pri">Ưu tiên cao</span>'].filter(Boolean).join(' · ');return`<strong>${E(t.t)}</strong>${t.l||g||a?`<small class="tgs">${t.l?'<span class="tg nt">Ghi chú, ý tưởng</span>':''}${g&&!(t.l&&z.k=='-')?`<span class="tg h${z.h}">${E(z.t)}</span>`:''}${a?`<span>${a}</span>`:''}</small>`:''}${t.l&&t.n?`<small class="ng">${E(t.n)}</small>`:''}${t.s==2?`<small class="st">Vướng${t.n?': '+E(t.n):''}</small>`:''}`};
-const row=t=>`<div class="row${t.s==3?' on':''}"><button class="ck" data-ck="${t.id}" aria-pressed="${t.s==3}" aria-label="Đánh dấu xong: ${E(t.t)}"><i>${t.s==3?'✓':''}</i></button><button data-id="${t.id}">${info(t)}</button>${due(t)}</div>`;
+/* Ý tưởng: độ nóng giảm dần theo số ngày từ lúc ghi (giờ tạo nằm trong mã), để nhắc làm sớm. */
+const LUA='<path d="M8 .8C8.6 4 13 5.6 13 10a5 5 0 0 1-10 0c0-2 1-3.300 2-4.300.2 1.200.8 1.900 1.500 2C6.200 5 6.600 2.600 8 .8z"/>';
+const tuoi=t=>{const c=parseInt(t.id.slice(0,8),36),n=Date.now();return t.eg?0:Math.max(0,Math.floor((n-(c>16e11&&c<n+864e5?c:t.m>16e11?t.m:n))/864e5))};
+const nong=t=>{const d=tuoi(t);return d<4?[3,d?`Đang nóng, ghi ${d} ngày trước`:'Vừa lóe lên hôm nay']:d<15?[2,`Còn ấm, đã chờ ${d} ngày`]:[1,`Sắp nguội, đã chờ ${d} ngày`]};
+const CAU=['Ý tưởng hay nhất là ý tưởng được làm thử.','Đối thủ có thể cũng đang nghĩ đến điều này. Ra tay trước.','Chọn một ý tưởng, làm bước nhỏ nhất ngay hôm nay.','Không cần hoàn hảo, chỉ cần bắt đầu.','Một ý tưởng chạy được ở một cửa hàng có thể nhân ra 300 cửa hàng.','Im lặng mà làm, để kết quả lên tiếng.','Lửa không giữ thì tắt. Hôm nay bạn giữ ý tưởng nào?'];
+const kho=()=>{const a=L.filter(t=>t.l&&t.s<3).length,y=L.filter(t=>t.y),x=y.filter(t=>t.s==3).length+L.filter(t=>t.l&&t.s==3).length;
+return`<section class="kho" aria-label="Kho ý tưởng">${[[62,5,0,18],[71,6.5,1.2,-14],[80,4.5,2.1,10],[88,7,.6,-20],[95,5.5,3,-8]].map(([l,t,w,x])=>`<i style="left:${l}%;--t:${t}s;--w:${w}s;--x:${x}px"></i>`).join('')}<h3>Kho ý tưởng</h3><p>${a?CAU[Math.floor(Date.now()/864e5)%CAU.length]:'Chưa có ý tưởng nào đang chờ. Ghi lại điều vừa lóe lên trong đầu bạn.'}</p><div class="so"><span><b>${a}</b>đang chờ</span><span><b>${y.length}</b>đã thành việc</span><span><b>${x}</b>đã làm xong</span></div><div class="acts"><button data-ca="note">+ Ghi ý tưởng mới</button>${a>1?'<button data-ca="boc">Bốc một ý tưởng</button>':''}</div></section>`};
+const idea=t=>{const[n,c]=nong(t),x=t.s==3;return`<div class="row idn${x?' on':''}" data-i="${t.id}" style="--n:${n}"><button class="ck" data-ck="${t.id}" aria-pressed="${x}" aria-label="Đánh dấu xong: ${E(t.t)}"><i>${x?'✓':''}</i></button><button data-id="${t.id}">${info(t)}</button>${due(t)}${x?'':`<div class="idf"><div class="nong">${[1,2,3].map(i=>`<svg viewBox="0 0 16 16" aria-hidden="true"${i<=n?' class="lua"':''}>${LUA}</svg>`).join('')}<span>${c}</span></div><button data-go="${t.id}">Bắt tay làm</button></div>`}</div>`};
+const row=t=>t.l?idea(t):`<div class="row${t.s==3?' on':''}"><button class="ck" data-ck="${t.id}" aria-pressed="${t.s==3}" aria-label="Đánh dấu xong: ${E(t.t)}"><i>${t.s==3?'✓':''}</i></button><button data-id="${t.id}">${info(t)}</button>${due(t)}</div>`;
 /* Xếp theo nhóm mục tiêu, trong nhóm việc gần hạn nhất đứng trước, việc đã xong xuống cuối. */
 const list=l=>goalsL().map(g=>{const a=l.filter(t=>gkey(t)==g.k).sort(near);if(!a.length)return'';const w=a.filter(t=>!t.l).length,n=a.length-w,r=a.filter(isLate).length;return`<h2 class="gh h${g.h}">${g.k=='-'&&!w?'Ghi chú, ý tưởng':E(g.t)}<span>${[w&&w+' việc',n&&n+' ghi chú',r&&`<b class="late">${r} trễ hạn</b>`].filter(Boolean).join(' · ')}</span></h2>${a.map(row).join('')}`}).join('');
 const avgT=l=>avg(l.filter(t=>!t.l)),avg=a=>a.length?Math.round(a.reduce((s,t)=>s+t.p,0)/a.length):0;
 let shut=new Set(['3','4','5']);
 const goals=l=>{let k='';return goalsL().map(({k:i,t,b,h:c})=>{const h=E(t),all=l.filter(t=>gkey(t)==i).sort(near);if(!all.length)return'';const a=all.filter(t=>!t.l),nt=all.length-a.length,p=avg(a),v=a.filter(t=>t.s==2).length,r=a.filter(isLate).length,z=b!=k?`<p class="gn">${b}</p>`:'';k=b;
-return z+`<details data-g="${i}"${shut.has(i)?'':' open'}><summary><div class="hd"><span class="gh h${c}">${h}</span><span>${a.length?p+'%':''}</span></div><div class="pr"><i style="width:${p}%"></i></div><small>${a.filter(t=>t.s==3).length}/${a.length} việc xong${nt?` · ${nt} ghi chú`:''}${r?` · <span class="late">${r} trễ hạn</span>`:''}${v?` · <span class="late">${v} vướng</span>`:''}</small></summary><div class="sub">${all.map(t=>`<div class="row"><button data-id="${t.id}">${info(t,0)}${t.l?'':`<small>${S[t.s]}, ${t.p}%</small>`}</button>${due(t)}</div>`).join('')}</div></details>`}).join('')};
+return z+`<details data-g="${i}"${shut.has(i)?'':' open'}><summary><div class="hd"><span class="gh h${c}">${h}</span><span>${a.length?p+'%':''}</span></div><div class="pr"><i style="width:${p}%"></i></div><small>${a.filter(t=>t.s==3).length}/${a.length} việc xong${nt?` · ${nt} ghi chú`:''}${r?` · <span class="late">${r} trễ hạn</span>`:''}${v?` · <span class="late">${v} vướng</span>`:''}</small></summary><div class="sub">${all.map(t=>t.l?idea(t):`<div class="row"><button data-id="${t.id}">${info(t,0)}<small>${S[t.s]}, ${t.p}%</small></button>${due(t)}</div>`).join('')}</div></details>`}).join('')};
 /* ---------- Khai trương ---------- */
 const kp=r=>avg(r.b),kdone=r=>r.b.length>0&&r.b.every(b=>b.s==3);
 const ylate=y=>!y.s&&!!y.d&&left(y.d)<0,blate=(r,b)=>b.s<3&&(!!(b.d||r.d)&&left(b.d||r.d)<0||b.c.some(ylate));
@@ -385,7 +404,7 @@ $('eg').hidden=!(kt?R:L).some(t=>t.eg)};
 const drawL=q=>{
 const g=$('fg').value,w=L.filter(t=>t.s<3),p=avgT(L);optG();
 const l=L.filter(t=>(g===''||(g=='note'?t.l:gkey(t)==g))&&(t.t+' '+t.o+' '+(t.l?t.n:'')).toLowerCase().includes(q)&&(!flt||(flt=='late'?isLate(t):t.s==2))).sort((a,b)=>a.d<b.d?-1:a.d>b.d?1:0);
-$('view').innerHTML='<div class="tl"><button data-ca="note">+ Ghi chú, ý tưởng</button><button data-ca="goal">Mục tiêu và màu tag</button></div>'+(l.length?(sub?goals:list)(l):`<p class="none">${L.length?'Không có đầu việc phù hợp.':'Chưa có đầu việc. Bấm "Thêm đầu việc" để bắt đầu.'}</p>`);
+$('view').innerHTML=kho()+'<div class="tl"><button data-ca="goal">Mục tiêu và màu tag</button></div>'+(l.length?(sub?goals:list)(l):`<p class="none">${L.length?'Không có đầu việc phù hợp.':'Chưa có đầu việc. Bấm "Thêm đầu việc" để bắt đầu.'}</p>`);
 return[p,w.filter(t=>!t.l).length,'Chưa xong',w.filter(isLate).length,'Trễ hạn',w.filter(t=>t.s==2).length]};
 const dark=()=>{const t=document.documentElement.dataset.theme;return t?t=='dark':matchMedia('(prefers-color-scheme:dark)').matches};
 const paint=()=>{$('theme').innerHTML=(innerWidth<480?'':'Giao diện ')+(innerWidth<480?(dark()?'Sáng':'Tối'):(dark()?'sáng':'tối'));$('theme').ariaLabel=dark()?'Giao diện sáng':'Giao diện tối';document.querySelector('meta[name=theme-color]').content='#000000'};
@@ -401,6 +420,9 @@ $('view').addEventListener('toggle',e=>{const k=e.target.dataset.k;if(k){flip.se
 const kind=()=>{const n=$('lo').value=='1';$('f').classList.toggle('gn2',n);$('d').required=!n;$('tl').textContent=n?'Ghi chú, ý tưởng':'Đầu việc';$('dl').textContent=n?'Hạn (không bắt buộc)':'Hạn hoàn thành';$('nl').textContent=n?'Nội dung':'Vướng mắc, ghi chú';$('dt').textContent=(ed?'Cập nhật ':'Thêm ')+(n?'ghi chú, ý tưởng':'đầu việc')};
 const open=(t,note)=>{ed=t?.id??null;const f=$('fg').value,v=t||{t:'',o:'',d:note?'':iso(7),u:'Vừa',s:0,p:0,k:'',n:'',l:note};optF(t?gkey(t):f&&f!='note'?f:note?'-':'0');for(const k of'toduspkn')$(k).value=v[k];if(v.nd)$('d').value='';$('lo').value=v.l?1:0;kind();$('po').value=v.p;$('del').hidden=!t;$('dlg').showModal();if(!t)$('t').focus()};
 $('lo').onchange=()=>{const n=$('lo').value=='1';if(n&&!ed&&$('g').value=='0')$('g').value='-';if(!n&&!$('d').value)$('d').value=iso(7);kind()};
+/* Bốc ngẫu nhiên một ý tưởng đang chờ, không lặp lại ý vừa bốc. */
+let bocI='';
+const boc=()=>{const q='.idn:not(.on)';if(!$('view').querySelector(q)){$('fg').value='';$('q').value='';flt='';draw()}let a=[...$('view').querySelectorAll(q)];if(a.length>1)a=a.filter(n=>n.dataset.i!=bocI);const n=a[Math.floor(Math.random()*a.length)];if(!n)return;bocI=n.dataset.i;const d=n.closest('details');if(d)d.open=true;for(const x of $('view').querySelectorAll('.boc'))x.classList.remove('boc');n.classList.add('boc');n.scrollIntoView({block:'center',behavior:still.matches?'auto':'smooth'});n.querySelector('[data-go]').focus({preventScroll:true});shot();toast('Hôm nay thử ý tưởng này nhé')};
 /* Mục tiêu tự thêm: tên và màu tag. */
 let gnew=false;
 const addZ=z=>{const n=el(`<div class="gr"><input aria-label="Tên mục tiêu" placeholder="Tên mục tiêu" maxlength="40" value="${E(z.t)}"><button type="button" class="cl h${z.h}" aria-label="Đổi màu tag"></button><button type="button" aria-label="Bỏ mục tiêu này">×</button></div>`),[t,c,x]=n.children,u=L.filter(t=>t.v==z.id).length;x.disabled=!!u;if(u)x.title=`Đang có ${u} đầu việc`;
@@ -409,15 +431,15 @@ const freeH=()=>{const u=[...$('gls').children].map(n=>n.hue());for(const h of[6
 const openG=(f)=>{gnew=f;$('gb').innerHTML=G.map((g,i)=>`<span class="tg h${i}">${g[0]}</span>`).join('');$('gls').replaceChildren();Z.forEach(z=>addZ(z));$('gdl').showModal();$('gdl').scrollTop=0;if(f||!Z.length)addZ({id:nid(),t:'',h:freeH()}).firstChild.focus()};
 $('ga').onclick=()=>openG(true);$('gad').onclick=()=>addZ({id:nid(),t:'',h:freeH()}).firstChild.focus();$('gcl').onclick=()=>$('gdl').close();
 $('gfm').onsubmit=e=>{e.preventDefault();const a=[...$('gls').children].map(n=>n.read()).filter(z=>z.t),was=new Set(Z.map(z=>z.id)),v=$('g').value;$('gdl').close();if(JSON.stringify(a)!=JSON.stringify(Z))change('Đã lưu mục tiêu',l=>l,k=>k,k=>k,()=>a);if($('dlg').open)optF(gnew&&a.findLast(z=>!was.has(z.id))?.id||v)};
-$('view').onclick=e=>{const b=e.target.closest('button');if(!b)return;const D=b.dataset;if(D.co)return openC(C.find(c=>c.id==D.co));if(D.ca){if(D.ca=='in')$('cfile').click();else if(D.ca=='lich')$('kfile').click();else if(D.ca=='vcf')vcf();else if(D.ca=='note')open(null,1);else if(D.ca=='goal')openG();else{lim+=200;draw()}return}if(D.km)return openM(R.find(r=>r.id==D.km));if(D.ko)return openR(R.find(r=>r.id==D.ko),D);if(D.ks)return openS(D.ks,D.b);if(D.kd)return openK(D.kd,D.b,D.y);if(D.kc||D.kv){const f=k=>k.find(r=>r.id==(D.kc||D.kv))?.b.find(y=>y.id==D.b),z=structuredClone(f(R));if(!z)return;const go=b=>{if(D.kc)return tickB(b);const y=b.c.find(y=>y.id==D.y);if(y)y.s=+!y.s;roll(b);return y?.s};
+$('view').onclick=e=>{const b=e.target.closest('button');if(!b)return;const D=b.dataset;if(D.co)return openC(C.find(c=>c.id==D.co));if(D.ca){if(D.ca=='in')$('cfile').click();else if(D.ca=='lich')$('kfile').click();else if(D.ca=='vcf')vcf();else if(D.ca=='note')open(null,1);else if(D.ca=='boc')boc();else if(D.ca=='goal')openG();else{lim+=200;draw()}return}if(D.km)return openM(R.find(r=>r.id==D.km));if(D.ko)return openR(R.find(r=>r.id==D.ko),D);if(D.go){open(L.find(t=>t.id==D.go));$('lo').value=0;$('lo').onchange();$('dt').textContent='Biến ý tưởng thành việc';return}if(D.ks)return openS(D.ks,D.b);if(D.kd)return openK(D.kd,D.b,D.y);if(D.kc||D.kv){const f=k=>k.find(r=>r.id==(D.kc||D.kv))?.b.find(y=>y.id==D.b),z=structuredClone(f(R));if(!z)return;const go=b=>{if(D.kc)return tickB(b);const y=b.c.find(y=>y.id==D.y);if(y)y.s=+!y.s;roll(b);return y?.s};
 const on=go(z);changeR(D.kc?on?'Đã xong một bước':'Đã mở lại':on?z.s==3?'Đã xong cả bước '+z.t:'Đã xong một việc nhỏ':'Đã mở lại việc nhỏ',k=>{go(f(k));return k});if(z.s==3)shot();
-$('view').querySelector(D.kc?`[data-kc="${D.kc}"][data-b="${D.b}"]`:`[data-kv="${D.kv}"][data-b="${D.b}"][data-y="${D.y}"]`)?.focus({preventScroll:true});return}const t=L.find(x=>x.id==(D.id||D.ck));if(!t)return;if(D.id)open(t);else{const s=t.s==3?1:3;change(s==3?t.l?'Đã xong ghi chú':'Đã xong một việc':'Đã mở lại',l=>{setS(l.find(x=>x.id==t.id),s);return l});if(s==3)shot()}};
+$('view').querySelector(D.kc?`[data-kc="${D.kc}"][data-b="${D.b}"]`:`[data-kv="${D.kv}"][data-b="${D.b}"][data-y="${D.y}"]`)?.focus({preventScroll:true});return}const t=L.find(x=>x.id==(D.id||D.ck));if(!t)return;if(D.id)open(t);else{const s=t.s==3?1:3;change(s==3?t.l?'Đã hiện thực hóa một ý tưởng':'Đã xong một việc':'Đã mở lại',l=>{setS(l.find(x=>x.id==t.id),s);return l});if(s==3)shot()}};
 $('q').oninput=$('fg').onchange=$('fd').onchange=()=>{lim=60;draw()};$('add').onclick=()=>sub==3?openC():sub==2?openR():open();$('x').onclick=()=>$('dlg').close();
 $('p').oninput=()=>{const p=+$('p').value;$('po').value=p;if(p==100)$('s').value=3;else if($('s').value==3||(p&&$('s').value==0))$('s').value=1};
 $('s').onchange=()=>{const s=+$('s').value;if(s==3)$('p').value=100;else if(s==0)$('p').value=0;else if($('p').value==100)$('p').value=50;$('po').value=$('p').value};
 $('f').onsubmit=e=>{e.preventDefault();const v={},w=L.find(t=>t.id==ed),q=$('g').value,base=/^[0-5]$/.test(q);for(const k of'toduspkn')v[k]='sp'.includes(k)?+$(k).value:$(k).value.trim();if(!v.t)return;const id=ed;
-v.g=base?+q:w?.g??0;v.v=base?undefined:q;v.l=$('lo').value=='1'?1:undefined;v.nd=v.l&&!v.d?1:undefined;if(v.nd)v.d=w?.d||iso(0);if(v.l){v.s=w?.s==3?3:0;v.p=v.s?100:0}$('dlg').close();
-change(id?'Đã cập nhật':v.l?'Đã thêm ghi chú':'Đã thêm đầu việc',l=>{const i=l.findIndex(t=>t.id==id);if(i<0)l.push({id:nid(),...v});else{const o=l[i];l[i]={...o,...v};if(o.eg){delete l[i].eg;l[i].id=nid()}}return l})};
+v.g=base?+q:w?.g??0;v.v=base?undefined:q;v.l=$('lo').value=='1'?1:undefined;const ra=w?.l&&!v.l;if(ra)v.y=1;else if(v.l)v.y=undefined;v.nd=v.l&&!v.d?1:undefined;if(v.nd)v.d=w?.d||iso(0);if(v.l){v.s=w?.s==3?3:0;v.p=v.s?100:0}$('dlg').close();
+if(ra||(!id&&v.l))shot();change(ra?'Ý tưởng đã thành đầu việc. Ra tay thôi!':id?'Đã cập nhật':v.l?'Đã giữ lại ý tưởng này':'Đã thêm đầu việc',l=>{const i=l.findIndex(t=>t.id==id);if(i<0)l.push({id:nid(),...v});else{const o=l[i];l[i]={...o,...v};if(o.eg){delete l[i].eg;l[i].id=nid()}}return l})};
 $('del').onclick=()=>{const id=ed;$('dlg').close();change('Đã xóa đầu việc',l=>l.filter(t=>t.id!=id))};
 $('clear').onclick=()=>change('Đã xóa ví dụ',l=>l.filter(t=>!t.eg),k=>k.filter(t=>!t.eg));
 $('toast').lastElementChild.onclick=()=>{if(old){apply(old.L,old.R,old.C,old.Z);old=null;draw();later()}$('toast').hidden=true};
