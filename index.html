@@ -226,7 +226,7 @@ h3{font:italic 800 18px/1.2 var(--disp);text-transform:uppercase;margin:6px 0 8p
 <div class="acts"><button type="button" class="go" id="ix">Đã hiểu</button></div></dialog>
 <div id="toast" role="status" hidden><span></span><button>Hoàn tác</button></div>
 <script>{
-const VER='2.7';
+const VER='2.8';
 const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const get=k=>{try{return localStorage.getItem(k)}catch{return null}},put=(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v);return true}catch{return false}};
 const json=s=>{try{return JSON.parse(s)}catch{return null}};
@@ -331,7 +331,7 @@ return[p,w.length,'Đang chuẩn bị',w.filter(lt).length,'Có bước trễ',w
 const fold=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d'),many=s=>s.split(/[;\n]/).map(x=>x.trim()).filter(Boolean),tel=s=>s.replace(/[^\d+]/g,'');
 /* Chuẩn hóa số: bỏ dấu cách, dấu chấm, gạch; đổi +84 thành 0; thêm số 0 ở đầu. Số không đủ chữ số thì giữ nguyên như đã ghi. */
 const num=x=>{let d=x.replace(/[\s.\-()\u00a0]/g,'').replace(/^(\+|00)84/,'0');if(!/^\d+$/.test(d))return x;if(/^84(\d{9}|2\d{9})$/.test(d))d='0'+d.slice(2);if(/^([35789]\d{8}|2\d{9})$/.test(d))d='0'+d;
-return/^0[35789]\d{8}$/.test(d)?d.replace(/(.{4})(.{3})/,'$1 $2 '):/^02\d{9}$/.test(d)?d.replace(/(.{3})(.{4})/,'$1 $2 '):x},fix=p=>[...new Set(many(p).flatMap(x=>{const a=x.split(/[,\/]/);return a.every(y=>tel(y).length>7)?a:[x]}).map(x=>num(x.trim())))].join('; ');
+return/^(0[35789]\d{8}|02\d{9})$/.test(d)?d:x},fix=p=>[...new Set(many(p).flatMap(x=>{const a=x.split(/[,\/]/);return a.every(y=>tel(y).length>7)?a:[x]}).map(x=>num(x.trim())))].join('; ');
 const sht=c=>c.g=='Nhà cung cấp'?c.o.split(' | ')[0]:c.o,hay=new WeakMap();
 const hit=c=>{let h=hay.get(c);if(!h){h=[fold([c.n,c.r,c.o,c.c,c.h,c.x,c.g].join(' '))+' '+many(c.p).map(tel).join(' '),fold(c.e+' '+c.k)];hay.set(c,h)}return h};
 let lim=60;

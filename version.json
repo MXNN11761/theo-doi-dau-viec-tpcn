@@ -1,5 +1,5 @@
 {
-  "version": "2.7",
+  "version": "2.8",
   "date": "2027-01-01",
-  "notes": "Khai trương: việc nhỏ trong từng bước, mỗi việc một ô tick, tiến độ tự tính"
+  "notes": "Danh bạ: số viết liền, chỉ bỏ khoảng trắng, dấu chấm và thêm số 0 ở đầu"
 }
