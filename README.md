@@ -2,6 +2,8 @@
 
 Trang theo dõi đầu việc theo hạn và theo mục tiêu BSC, có giao diện sáng và tối. Một file HTML, không cần cài đặt.
 
+Danh sách xếp theo nhóm mục tiêu, trong nhóm việc gần hạn nhất đứng trước. **+ Ghi chú, ý tưởng** tạo mục có tag đỏ, không bắt buộc có hạn và không tính vào phần trăm tiến độ. **Mục tiêu và màu tag** dùng để thêm mục tiêu riêng.
+
 ## Bật trang web (làm một lần)
 1. Vào **Settings → General**, kéo xuống **Danger Zone → Change repository visibility**, chọn **Public**. Gói GitHub miễn phí chỉ mở được trang web từ repository công khai.
 2. Vào **Settings → Pages**. Ở **Source** chọn **Deploy from a branch**, chọn nhánh **main**, thư mục **/ (root)**, bấm **Save**.
