@@ -2,3 +2,6 @@ sao-luu-dau-viec-*.json
 dau-viec-tpcn-*.csv
 .DS_Store
 Thumbs.db
+*.xlsx
+*.vcf
+*.csv

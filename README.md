@@ -18,6 +18,11 @@ Khi kết nối, các đầu việc ví dụ sẽ tự được bỏ đi.
 ## Theo dõi khai trương
 Bấm tab **Khai trương**, rồi **Thêm cửa hàng**. Mỗi cửa hàng có tên, mã store (cập nhật khi có), mail, ngày khai trương và bốn bước sẵn: DMHH, CTKM khai trương, Đặt hàng, Tủ đông, tủ mát về. Có thể thêm, đổi tên hoặc bỏ bước, và thêm thông tin tùy ý.
 
+## Danh bạ
+Bấm tab **Danh bạ**, rồi **Nạp từ file Excel** để đưa file danh bạ vào máy đang dùng. Tìm theo tên, số, nhà cung cấp; bấm số để gọi; bấm **Sửa** để cập nhật. Nút **Tải file cho điện thoại** tạo file `.vcf` để nhập vào ứng dụng Danh bạ.
+
+Danh bạ chỉ nằm trên máy đã nạp. Muốn dùng chung nhiều máy, mở **Đồng bộ** và tích **Đồng bộ cả danh bạ** trên từng máy. **Không đưa file danh bạ lên repository này.**
+
 ## Dữ liệu nằm ở đâu
 - Đầu việc và cửa hàng bạn nhập nằm trong trình duyệt và trong một Gist bí mật (`dau-viec-tpcn.json` và `khai-truong-tpcn.json`), không nằm trong repository này.
 - Gist bí mật không hiện công khai, nhưng ai có đường link đều xem được. Không chia sẻ link đó.
