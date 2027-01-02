@@ -178,9 +178,9 @@ h3{font:italic 800 18px/1.2 var(--disp);text-transform:uppercase;margin:6px 0 8p
 .qc:not([hidden]){display:flex!important;align-items:start;gap:10px}.qc input{width:22px;height:22px;min-height:0;flex:none}#qok:disabled{opacity:.35;cursor:not-allowed;box-shadow:none}#stat>div b{font-size:clamp(18px,5.4vw,42px)}#qdl{width:min(820px,calc(100vw - 20px))}#qs p{margin:0 0 6px}.qk{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.qk>div{border:1px solid var(--line);padding:6px 12px;font-size:13px;color:var(--mut)}.qk b{display:block;font:italic 800 20px/1.2 var(--disp);color:var(--ink);font-variant-numeric:lining-nums}.qk .e,.qk .e b,.ql .e b{color:var(--late)}.qk .e{border-color:var(--late)}.qk .a,.qk .a b,.ql .a b{color:var(--hot)}.qk .a{border-color:var(--hot)}.ql{max-height:38dvh;overflow:auto;margin:0;padding:0;list-style:none;border-block:1px solid var(--line);font-size:14px}.ql li{padding:6px 0;border-bottom:1px dashed var(--line);overflow-wrap:anywhere}.qx{border:2px solid var(--late);padding:10px 12px;margin:0 0 10px;color:var(--late);font-weight:600}
 .qn{border-left:4px solid var(--hot);padding:6px 12px;margin:10px 0;font-size:14px}.ctn summary{grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:baseline}.ctn summary b{font-size:16px}.ctn summary small{grid-column:1/-1}.ctn summary>span{font-weight:700;color:var(--nos);font-variant-numeric:lining-nums}.ctr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;padding:7px 0;border-top:1px dashed var(--line);font-size:14px;overflow-wrap:anywhere}.ctr>span:last-child{text-align:right;font-variant-numeric:lining-nums}.ctr small{color:var(--mut)}.ctr.het{opacity:.6}
 /* ---------- Giao diện gọn: nét 1px, bo góc nhỏ, chữ thường, ít phát sáng. Phần hình và tên trang giữ nguyên. ---------- */
-:root{--r:7px;--bg:light-dark(#f5f5f4,#040405);--soft:light-dark(#eae9e8,#121214);--bd:light-dark(#aaa4a7,#3c3a3e);--line:light-dark(#d3cfd1,#232225);--card:light-dark(#fff,#0a0b0c);--act:#0b6a3c;--ui:'Be Vietnam Pro',system-ui,sans-serif}
+:root{--r:7px;--bg:light-dark(#f5f5f4,#131b18);--soft:light-dark(#eae9e8,#2a3732);--ink:light-dark(#0f0d0e,#f6f8f7);--mut:light-dark(#524c4f,#b7c1bc);--nos:light-dark(var(--d1),#2ee587);--late:light-dark(#a00f16,#ff8078);--bd:light-dark(#aaa4a7,#62716a);--line:light-dark(#d3cfd1,#38453f);--card:light-dark(#fff,#1e2924);--act:#0c7a45;--ui:'Be Vietnam Pro',system-ui,sans-serif}
 body{font-size:15px}
-button{min-height:38px;padding:5px 14px;font-size:14px;font-weight:500;border-radius:var(--r);border-color:var(--bd);background:none;transition:background .15s,border-color .15s}
+button{min-height:38px;padding:5px 14px;font-size:14px;font-weight:500;border-radius:var(--r);border-color:var(--bd);background:light-dark(#fff,#222e29);transition:background .15s,border-color .15s}
 button:hover{border-color:var(--mut);background:var(--soft)}
 :focus-visible{outline-width:2px}
 input,select,textarea{color:var(--ink);min-height:38px;font-size:14px;padding:7px 11px;border-color:var(--bd);border-radius:var(--r);background-color:var(--card);transition:border-color .15s}
@@ -189,11 +189,11 @@ input:focus,select:focus,textarea:focus{outline:0;border-color:var(--nos);box-sh
 input[type=date]{font-size:14px;padding-inline:9px 6px}input[type=range]{min-height:24px;box-shadow:none}
 select{appearance:none;padding-right:30px;text-overflow:ellipsis;background-image:linear-gradient(45deg,#0000 50%,var(--mut) 50%),linear-gradient(-45deg,#0000 50%,var(--mut) 50%);background-size:5px 5px;background-position:right 16px top 55%,right 11px top 55%;background-repeat:no-repeat}
 ::placeholder{color:var(--mut);opacity:.8}
-.go,.go:hover{background:var(--act);border-color:#0000;color:#fff;box-shadow:none}.go:hover{background:#0e8049}
+.go,.go:hover{background:var(--act);border-color:#0000;color:#fff;box-shadow:none}.go:hover{background:#0f8f52}
 .top button{min-height:34px;font-size:13px;font-weight:500;padding-inline:12px;border-color:#ffffff2b;background:#0008;backdrop-filter:blur(6px)}#gh::before{width:7px;height:7px}
 #hud{border-color:#ffffff14}
 #stat{gap:0;padding-block:6px 10px}
-#stat>*{min-height:66px;position:relative;clip-path:none;background:none;font-size:12.5px;font-weight:400;color:#a39da0;gap:5px;padding:8px 6px}
+#stat>*{min-height:66px;position:relative;clip-path:none;background:none;font-size:12.5px;font-weight:400;color:#c3cbc7;gap:5px;padding:8px 6px}
 #stat>*+*{border-left:1px solid #ffffff14}
 #stat b,#stat>div b{font:500 27px/1.1 var(--ui);letter-spacing:-.02em;font-variant-numeric:lining-nums tabular-nums;text-shadow:none;color:#f4f2f3}
 #stat .r b,#stat .h b{text-shadow:none}
@@ -231,6 +231,7 @@ label{font-size:13px;gap:5px;color:var(--mut)}.nu,.qc{color:var(--ink)}form{gap:
 footer{font-size:13px}.ct a.ml,.kv,.hi{font-size:13.5px}
 @media(max-width:760px){button,input,select,textarea,.vn .ck,.idf button,.top button,.dl.co{min-height:44px}input,select,textarea,input[type=date],.nb input,.nb select,.hm0 input{font-size:16px}}
 @media(max-width:480px){.hv{background:none;border-radius:0}#stat>*{min-height:62px;font-size:11.5px;padding-inline:3px;align-content:start}#stat b,#stat>div b{font-size:21px}.bar .go{flex:1 1 100%}.bar input,.bar select{flex:1 1 120px}.sw{display:grid;grid-template-columns:repeat(3,1fr);gap:0}.sw button,.sw button:hover{flex:none;font-size:14px;padding:6px 4px;margin:0}.kt{padding-inline:12px}dialog{padding:18px 16px}.tl button{font-size:13.5px}.ctr{grid-template-columns:minmax(0,1.2fr) auto}}
+.sb,.kv .dim,.kv .dim span,.mo .ck,.mo .ck span{color:light-dark(#686265,#a5b0aa)}.mo .ck i{border-color:light-dark(#8d878a,#7f8c85)}#hud{background:linear-gradient(#000,light-dark(#000,#0f1613))}.row>button,.lm button,.hm0 h4 button,#toast button,#upd button{background:none}
 </style>
 </head>
 <body>
@@ -341,7 +342,7 @@ footer{font-size:13px}.ct a.ml,.kv,.hi{font-size:13.5px}
 <div class="acts"><button type="button" class="go" id="ix">Đã hiểu</button></div></dialog>
 <div id="toast" role="status" hidden><span></span><button>Hoàn tác</button></div>
 <script>{
-const VER='2.24';
+const VER='2.25';
 const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const get=k=>{try{return localStorage.getItem(k)}catch{return null}},put=(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v);return true}catch{return false}};
 const json=s=>{try{return JSON.parse(s)}catch{return null}};
