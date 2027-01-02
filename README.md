@@ -39,3 +39,5 @@ Danh bạ chỉ nằm trên máy đã nạp. Muốn dùng chung nhiều máy, m�
 2. Đổi `version` trong `version.json` cho khớp.
 3. Đổi `CACHE` trong `sw.js`.
 4. Đẩy lên nhánh `main`. Sau 1–2 phút trang tự cập nhật, các máy đang mở sẽ hiện "Có phiên bản mới". Dữ liệu đã nhập được giữ nguyên.
+
+**Tab CNMS** theo dõi các kỳ cẩm nang mua sắm. Mỗi kỳ có ngày chạy, hạn từng bước tự tính theo số ngày trước ngày chạy và chỉnh được ở **Cài đặt mốc tiến độ**. Các kỳ tự chia nhóm màu: đang setup, setup xong chờ chạy, đang chạy. Kỳ đã kết thúc gập lại ở cuối.

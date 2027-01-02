@@ -1,5 +1,5 @@
 {
-  "version": "2.16",
+  "version": "2.17",
   "date": "2027-01-01",
-  "notes": "Hợp đồng thuê: thêm việc nhỏ Triển khai CH"
+  "notes": "Thêm tab CNMS: lịch các kỳ, mốc tiến độ tự tính theo ngày chạy"
 }
