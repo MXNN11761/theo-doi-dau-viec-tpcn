@@ -1,5 +1,5 @@
 {
-  "version": "2.22",
+  "version": "2.23",
   "date": "2027-01-01",
-  "notes": "Chữ ký nhỏ và chìm hơn; tab Cho thuê: form cho nhân viên, soát lỗi trước khi nạp, xuất CSDL"
+  "notes": "Form cho thuê: bỏ Tủ MP, thêm nhân sự phụ trách, tách số HĐ và tiến độ"
 }
