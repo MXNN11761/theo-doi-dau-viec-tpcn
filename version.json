@@ -1,5 +1,5 @@
 {
-  "version": "2.27",
+  "version": "2.28",
   "date": "2027-01-01",
-  "notes": "Nút Biểu đồ Gantt cho Đầu việc, HĐ thuê, Khai trương, CNMS, Cho thuê"
+  "notes": "Đầu việc Doanh thu cho thuê nối với tab Cho thuê: việc nhỏ Nạp CSDL và danh sách chờ nạp theo nhân sự"
 }

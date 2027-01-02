@@ -45,3 +45,5 @@ Danh bạ chỉ nằm trên máy đã nạp. Muốn dùng chung nhiều máy, m�
 **Tab Cho thuê** là CSDL cho thuê vị trí trưng bày. Tải form có công thức gửi nhân viên, nạp file trả về. File được soát lỗi trước, CSDL chỉ thay đổi khi bấm nạp, và gỡ được từng lần nạp.
 
 **Biểu đồ Gantt** có ở các tab Đầu việc, Mục tiêu BSC, Khai trương, CNMS, Cho thuê. Chọn tỷ lệ Tuần, Tháng, Quý; bấm tên để sửa, bấm mũi tên để xem việc con. Thanh của đầu việc tính từ Ngày bắt đầu, chưa nhập thì từ ngày tạo việc.
+
+**Chờ nạp CSDL**: đầu việc thuộc mục tiêu Doanh thu cho thuê tự hiện trong tab Cho thuê, xếp theo người phụ trách. Nạp file và chọn đầu việc thì việc nhỏ Nạp CSDL tự tick; gỡ lần nạp thì quay lại danh sách chờ.
