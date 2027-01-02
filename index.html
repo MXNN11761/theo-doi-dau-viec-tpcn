@@ -232,6 +232,25 @@ footer{font-size:13px}.ct a.ml,.kv,.hi{font-size:13.5px}
 @media(max-width:760px){button,input,select,textarea,.vn .ck,.idf button,.top button,.dl.co{min-height:44px}input,select,textarea,input[type=date],.nb input,.nb select,.hm0 input{font-size:16px}}
 @media(max-width:480px){.hv{background:none;border-radius:0}#stat>*{min-height:62px;font-size:11.5px;padding-inline:3px;align-content:start}#stat b,#stat>div b{font-size:21px}.bar .go{flex:1 1 100%}.bar input,.bar select{flex:1 1 120px}.sw{display:grid;grid-template-columns:repeat(3,1fr);gap:0}.sw button,.sw button:hover{flex:none;font-size:14px;padding:6px 4px;margin:0}.kt{padding-inline:12px}dialog{padding:18px 16px}.tl button{font-size:13.5px}.ctr{grid-template-columns:minmax(0,1.2fr) auto}}
 .sb,.kv .dim,.kv .dim span,.mo .ck,.mo .ck span{color:light-dark(#686265,#a5b0aa)}.mo .ck i{border-color:light-dark(#8d878a,#7f8c85)}#hud{background:linear-gradient(#000,light-dark(#000,#0f1613))}.row>button,.lm button,.hm0 h4 button,#toast button,#upd button{background:none}
+/* Xanh phát sáng trên nền nét mảnh: chỉ ở nút chính, tab đang mở, số đang chọn, tiến độ, hạn và ô đang nhập. */
+:root{--tx:light-dark(#0000,#0ccc6680);--g1:light-dark(#0a8a4a4d,#0ccc6666);--g2:light-dark(#0a8a4a26,#0ccc6633);--gl:light-dark(#0a8a4a,#0ccc66)}
+.go,.go:hover{background:linear-gradient(#0b7a44,#064a29);border-color:var(--neo);box-shadow:0 0 14px var(--g1),inset 0 1px 0 #ffffff26}.go:hover{box-shadow:0 0 24px var(--g1),inset 0 1px 0 #ffffff40}#qok:disabled{box-shadow:none}
+.top button:hover{border-color:var(--neo);box-shadow:0 0 12px #0ccc6655}#gh[data-s=ok]::before{box-shadow:0 0 8px #3ee08f}
+#hud{border-color:#0ccc6640;box-shadow:0 1px 18px #0ccc661f}
+#stat b,#stat>div b{text-shadow:0 0 16px #0ccc6680}#stat .r b{text-shadow:0 0 16px #ff2a1f80}#stat .h b{text-shadow:0 0 16px #ffab1a66}
+#stat [aria-pressed=true]{background:radial-gradient(70% 90% at 50% 100%,#0ccc6638,#0000)}#stat [aria-pressed=true] b{color:#9dffc9;text-shadow:0 0 18px #0ccc66}#stat .r[aria-pressed=true] b{color:#ff6a60;text-shadow:0 0 18px #ff2a1f}#stat .h[aria-pressed=true] b{color:#ffd071;text-shadow:0 0 18px #ffab1a}
+#stat [aria-pressed=true]::after{width:44px;margin-left:-22px;box-shadow:0 0 10px var(--neo),0 0 22px var(--neo)}
+.sw [aria-pressed=true],.sw [aria-pressed=true]:hover{color:light-dark(#08552f,#5dffa8);text-shadow:0 0 14px var(--tx);border-bottom-color:var(--gl);box-shadow:0 7px 12px -7px var(--gl)}
+.tl button:hover,.acts button:not(.go):hover{border-color:var(--gl);box-shadow:0 0 12px var(--g2)}
+input:focus,select:focus,textarea:focus{border-color:var(--gl);box-shadow:0 0 0 1px var(--gl),0 0 16px var(--g1)}
+.pr{overflow:visible}.pr i{border-radius:2px;box-shadow:0 0 10px var(--g1)}.cn .pr i{box-shadow:0 0 10px color-mix(in srgb,var(--h) 45%,transparent)}
+.kt{border-color:light-dark(#0a8a4a59,#0ccc6647);box-shadow:0 0 22px var(--g2)}.cn{border-color:color-mix(in srgb,var(--h) 32%,transparent);border-left-color:var(--h);box-shadow:0 0 20px color-mix(in srgb,var(--h) 13%,transparent)}
+.on .ck i,.vn .dn i{border-color:var(--neo);box-shadow:0 0 10px var(--g1)}
+.dl.co:not(.xg){box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--c) 50%,transparent),0 0 12px color-mix(in srgb,var(--c) 18%,transparent)}
+.kd:first-child:not(.no){border-color:color-mix(in srgb,var(--nos) 55%,transparent);box-shadow:0 0 12px var(--g2)}.cn .kd:first-child:not(.no),.kd.ht:first-child{border-color:currentColor;box-shadow:none}
+.gh{text-shadow:0 0 14px light-dark(#0000,color-mix(in srgb,var(--h) 40%,#0000))}.kt .hd span,.ctn summary>span{text-shadow:0 0 14px var(--tx)}
+dialog{border-color:light-dark(#0a8a4a80,#0ccc6680);box-shadow:0 0 50px var(--g2),0 24px 80px #000a}
+#lg7 .ch{box-shadow:0 0 12px var(--g1)}
 </style>
 </head>
 <body>
@@ -342,7 +361,7 @@ footer{font-size:13px}.ct a.ml,.kv,.hi{font-size:13.5px}
 <div class="acts"><button type="button" class="go" id="ix">Đã hiểu</button></div></dialog>
 <div id="toast" role="status" hidden><span></span><button>Hoàn tác</button></div>
 <script>{
-const VER='2.25';
+const VER='2.26';
 const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const get=k=>{try{return localStorage.getItem(k)}catch{return null}},put=(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v);return true}catch{return false}};
 const json=s=>{try{return JSON.parse(s)}catch{return null}};
