@@ -43,3 +43,5 @@ Danh bạ chỉ nằm trên máy đã nạp. Muốn dùng chung nhiều máy, m�
 **Tab CNMS** theo dõi các kỳ cẩm nang mua sắm. Mỗi kỳ có ngày chạy, hạn từng bước tự tính theo số ngày trước ngày chạy và chỉnh được ở **Cài đặt mốc tiến độ**. Các kỳ tự chia nhóm màu: đang setup, setup xong chờ chạy, đang chạy. Kỳ đã kết thúc gập lại ở cuối.
 
 **Tab Cho thuê** là CSDL cho thuê vị trí trưng bày. Tải form có công thức gửi nhân viên, nạp file trả về. File được soát lỗi trước, CSDL chỉ thay đổi khi bấm nạp, và gỡ được từng lần nạp.
+
+**Biểu đồ Gantt** có ở các tab Đầu việc, Mục tiêu BSC, Khai trương, CNMS, Cho thuê. Chọn tỷ lệ Tuần, Tháng, Quý; bấm tên để sửa, bấm mũi tên để xem việc con. Thanh của đầu việc tính từ Ngày bắt đầu, chưa nhập thì từ ngày tạo việc.
